@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Frontend Developer
 
-<!--
-**Kurmanbekov2006/kurmanbekov2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 I build modern web applications using HTML, CSS and JavaScript  
+🌱 Currently improving my skills in frontend development and React
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### 🌦 Weather App
+API application with real-time weather data and geolocation
+
+### 🛒 Mini Shop
+E-commerce app with cart and total calculation
+
+### 📝 To-Do List
+Task manager with localStorage support
+
+### 🌙 Theme Switcher
+Dark/Light mode toggle with saved preferences
+
+### 🧮 Calculator
+Simple calculator with full logic operations
+
+### ⏰ Live Clock
+Real-time digital clock application
+
+---
+
+## 🛠 Tech Stack
+HTML | CSS | JavaScript | REST API
+
+---
+
+## 📫 Contact
+Telegram: @kurmanbekov.lll
